@@ -4,7 +4,7 @@ Application de liste de tâches réalisée en HTML, CSS et JavaScript pur dans l
 
 ## Démo
 
-[Voir le dépôt GitHub](https://github.com/KuniBlade/todo_app_mine)
+[Voir la démonstration](https://todoappmine.vercel.app/)
 
 ## Fonctionnalités
 
